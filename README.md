@@ -46,7 +46,7 @@ Coming soon...
 
 ## 🤝 Let's connect
 
-[LinkedIn]((https://www.linkedin.com/in/santiagotrujillonavarro/))
+[LinkedIn](https://www.linkedin.com/in/santiagotrujillonavarro/)
 
 <!--
 **SantiTru/SantiTru** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
