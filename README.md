@@ -2,7 +2,9 @@
 
 Student of Certificate of Higher Education in Design and Development of Web Applications  at @CPIFPAlanTuring
 
-![Banner_Github](https://github.com/SantiTru/SantiTru/assets/117385307/f221de8e-4806-4ebb-ba3f-44b41b04af9a)
+<p align="center">
+  <img src="./banner.png" alt="Santi Trujillo | Data, Cloud & AI" width="100%">
+</p>
 
 
 <!--
